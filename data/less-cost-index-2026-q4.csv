@@ -1,0 +1,61 @@
+edition,published,rank,region,index_uk_typical_100,regional_factor,job,uk_typical_low_gbp,uk_typical_high_gbp,regional_low_gbp,regional_high_gbp,regional_midpoint_gbp,cost_guide_url
+Q4 2026,2026-10-26,1,London,117.0,1.17,New fitted kitchen,5000,13000,5850,15210,10530,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,1,London,117.0,1.17,Full bathroom renovation,7500,10000,8775,11700,10238,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,1,London,117.0,1.17,Single-storey extension,53000,65000,62010,76050,69030,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,1,London,117.0,1.17,Rear dormer loft conversion,45000,66000,52650,77220,64935,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,1,London,117.0,1.17,New roof,5000,18000,5850,21060,13455,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,1,London,117.0,1.17,Block paving driveway,4200,5000,4914,5850,5382,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,New fitted kitchen,5000,13000,5350,13910,9630,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,Full bathroom renovation,7500,10000,8025,10700,9363,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,Single-storey extension,53000,65000,56710,69550,63130,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,Rear dormer loft conversion,45000,66000,48150,70620,59385,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,New roof,5000,18000,5350,19260,12305,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,2,South East,107.0,1.07,Block paving driveway,4200,5000,4494,5350,4922,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,New fitted kitchen,5000,13000,5250,13650,9450,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,Full bathroom renovation,7500,10000,7875,10500,9188,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,Single-storey extension,53000,65000,55650,68250,61950,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,Rear dormer loft conversion,45000,66000,47250,69300,58275,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,New roof,5000,18000,5250,18900,12075,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,3,East of England,105.0,1.05,Block paving driveway,4200,5000,4410,5250,4830,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,New fitted kitchen,5000,13000,5100,13260,9180,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,Full bathroom renovation,7500,10000,7650,10200,8925,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,Single-storey extension,53000,65000,54060,66300,60180,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,Rear dormer loft conversion,45000,66000,45900,67320,56610,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,New roof,5000,18000,5100,18360,11730,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,4,North West,102.0,1.02,Block paving driveway,4200,5000,4284,5100,4692,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,New fitted kitchen,5000,13000,4950,12870,8910,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,Full bathroom renovation,7500,10000,7425,9900,8663,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,Single-storey extension,53000,65000,52470,64350,58410,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,Rear dormer loft conversion,45000,66000,44550,65340,54945,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,New roof,5000,18000,4950,17820,11385,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,5,Midlands,99.0,0.99,Block paving driveway,4200,5000,4158,4950,4554,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,New fitted kitchen,5000,13000,4850,12610,8730,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,Full bathroom renovation,7500,10000,7275,9700,8488,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,Single-storey extension,53000,65000,51410,63050,57230,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,Rear dormer loft conversion,45000,66000,43650,64020,53835,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,New roof,5000,18000,4850,17460,11155,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,6,South West,97.0,0.97,Block paving driveway,4200,5000,4074,4850,4462,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,New fitted kitchen,5000,13000,4650,12090,8370,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,Full bathroom renovation,7500,10000,6975,9300,8138,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,Single-storey extension,53000,65000,49290,60450,54870,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,Rear dormer loft conversion,45000,66000,41850,61380,51615,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,New roof,5000,18000,4650,16740,10695,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,7,Wales,93.0,0.93,Block paving driveway,4200,5000,3906,4650,4278,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,New fitted kitchen,5000,13000,4450,11570,8010,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,Full bathroom renovation,7500,10000,6675,8900,7788,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,Single-storey extension,53000,65000,47170,57850,52510,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,Rear dormer loft conversion,45000,66000,40050,58740,49395,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,New roof,5000,18000,4450,16020,10235,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,8,North East,89.0,0.89,Block paving driveway,4200,5000,3738,4450,4094,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,New fitted kitchen,5000,13000,4450,11570,8010,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,Full bathroom renovation,7500,10000,6675,8900,7788,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,Single-storey extension,53000,65000,47170,57850,52510,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,Rear dormer loft conversion,45000,66000,40050,58740,49395,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,New roof,5000,18000,4450,16020,10235,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,8,Yorkshire,89.0,0.89,Block paving driveway,4200,5000,3738,4450,4094,https://less.co.uk/home-improvements/driveways/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,New fitted kitchen,5000,13000,5000,13000,9000,https://less.co.uk/home-improvements/kitchens/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,Full bathroom renovation,7500,10000,7500,10000,8750,https://less.co.uk/home-improvements/bathrooms/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,Single-storey extension,53000,65000,53000,65000,59000,https://less.co.uk/home-improvements/extensions/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,Rear dormer loft conversion,45000,66000,45000,66000,55500,https://less.co.uk/home-improvements/loft-conversions/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,New roof,5000,18000,5000,18000,11500,https://less.co.uk/home-improvements/roofing/cost
+Q4 2026,2026-10-26,,Scotland,100.0,1.00,Block paving driveway,4200,5000,4200,5000,4600,https://less.co.uk/home-improvements/driveways/cost

@@ -1,0 +1,31 @@
+survey,collected,measure,group,unit,firms,median,p25,p75,note
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT",UK,GBP inc VAT,120,95,80,109.5,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT","UK, firms stating VAT",GBP inc VAT,75,96,90,114,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, starting ('from') price inc VAT",UK,GBP inc VAT,80,80,70,94.88,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",South East,GBP inc VAT,14,105,90,115.5,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",London,GBP inc VAT,12,102,90,120,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",East of England,GBP inc VAT,13,100,90,114,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",North West,GBP inc VAT,9,95,70,105.9,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",Scotland,GBP inc VAT,14,92.5,84,112.5,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",Midlands,GBP inc VAT,12,90,70,107,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",South West,GBP inc VAT,12,90,72,98.99,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",Yorkshire,GBP inc VAT,17,90,79.5,105,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",Wales,GBP inc VAT,7,85,75,99,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Standard gas boiler service, fixed price inc VAT, local firms",North East,GBP inc VAT,4,84.5,72.5,96.5,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Landlord gas safety certificate (CP12) on its own,UK,GBP inc VAT,50,84,70,99,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Boiler service and landlord gas safety certificate together,UK,GBP inc VAT,42,132.5,98.74,163.5,
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Oil boiler service,UK,GBP inc VAT,14,157,144,180,fewer than 30 firms
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Monthly service plan from a local firm (per month),UK,GBP per month,17,10,8,18,fewer than 30 firms
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2019,"index, 2019 = 100",,100,,,base year
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2020,"index, 2019 = 100",14,101.9,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2021,"index, 2019 = 100",29,102.2,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2022,"index, 2019 = 100",30,106.4,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2023,"index, 2019 = 100",22,111,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2024,"index, 2019 = 100",33,114.7,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2025,"index, 2019 = 100",39,116.3,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,Same-firm price index,2026,"index, 2019 = 100",60,122,,,firms = firms linking this year to an earlier one
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Average price change since 2019, same firms",UK,percent,20,33,,,20% of these firms charge the same as then
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Average price change since 2021, same firms",UK,percent,30,20,,,30% of these firms charge the same as then
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Average price change since 2022, same firms",UK,percent,31,16,,,35% of these firms charge the same as then
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Average price change since 2024, same firms",UK,percent,43,9,,,47% of these firms charge the same as then
+Less.co.uk Boiler Service Price Survey 2026,2026-10-27 to 2026-10-28,"Average price change since 2025, same firms",UK,percent,47,5,,,66% of these firms charge the same as then

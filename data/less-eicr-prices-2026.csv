@@ -1,0 +1,26 @@
+survey,collected,measure,group,unit,firms,median,p25,p75,note
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT","UK, electricians",GBP inc VAT,59,200,155.99,264,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT","UK, landlord-certificate companies",GBP inc VAT,23,129,110,190,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT","UK, all firms",GBP inc VAT,82,180,140,228.25,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT","UK, all firms stating VAT",GBP inc VAT,44,201.4,155.1,269.7,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, starting ('from') price inc VAT","UK, all firms",GBP inc VAT,81,140,112.5,177.5,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 1-bed flat, fixed price inc VAT","UK, all firms",GBP inc VAT,42,125,109,180,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 2-bed home, fixed price inc VAT","UK, all firms",GBP inc VAT,40,149.5,119.25,203,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 4-bed house, fixed price inc VAT","UK, all firms",GBP inc VAT,36,212.5,145.25,283.25,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 5 bedrooms or more, fixed price inc VAT","UK, all firms",GBP inc VAT,22,249,159.75,300,fewer than 30 firms
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, each extra circuit, inc VAT","UK, all firms",GBP inc VAT,17,18,11,24.5,fewer than 30 firms
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",South East,GBP inc VAT,5,228,178,258.4,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",South West,GBP inc VAT,9,220,185.2,300,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",London,GBP inc VAT,8,218,166.99,255.5,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",East of England,GBP inc VAT,3,216,155.99,229,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",Scotland,GBP inc VAT,4,210,170,346,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",Midlands,GBP inc VAT,9,180,145,335,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",Yorkshire,GBP inc VAT,6,180,174.25,247.2,"fewer than 10 firms, treat as a rough guide"
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",North West,GBP inc VAT,10,170,138.75,198.75,
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",Wales,GBP inc VAT,0,,,,no local electrician with a fixed price found
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"EICR, 3-bed house, fixed price inc VAT, local electricians",North East,GBP inc VAT,0,,,,no local electrician with a fixed price found
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"Average price change since 2021, same firms","UK, all firms",percent,22,16,,,41% of these firms charge the same as then; CPI rose 28% over the same time
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"Average price change since 2022, same firms","UK, all firms",percent,21,9,,,33% of these firms charge the same as then; CPI rose 16% over the same time
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"Average price change since 2023, same firms","UK, all firms",percent,17,1,,,47% of these firms charge the same as then; CPI rose 9% over the same time
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"Average price change since 2024, same firms","UK, all firms",percent,32,3,,,50% of these firms charge the same as then; CPI rose 7% over the same time
+Less.co.uk EICR Price Survey 2026,2026-10-28 to 2026-10-29,"Average price change since 2025, same firms","UK, all firms",percent,41,5,,,63% of these firms charge the same as then; CPI rose 3% over the same time
