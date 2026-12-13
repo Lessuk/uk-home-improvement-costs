@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit Less.co.uk and link to the page for the dataset you use (see README.md)."
+title: "UK home improvement price data from Less.co.uk"
+type: dataset
+authors:
+  - name: "Less.co.uk"
+    website: "https://less.co.uk"
+license: CC-BY-4.0
+url: "https://less.co.uk/about/our-data"
+repository-code: "https://github.com/Lessuk/uk-home-improvement-costs"
+date-released: 2026-12-13
+keywords:
+  - home improvement
+  - prices
+  - UK
+  - cost index
+  - open data
